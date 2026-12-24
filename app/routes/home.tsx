@@ -161,7 +161,7 @@ export default function Home() {
         {/* // Source - https://stackoverflow.com/a/76484179
           // Posted by user21915868, modified by community. See post 'Timeline' for change history
           // Retrieved 2026-07-22, License - CC BY-SA 4.0 */}
-        <form action="http://www.google.com/search" method="get" >
+        <form action="https://www.google.com/search" method="get" >
           <nav ref={zoekbalk} className="center-align no-space">
             <Input label="Zoeken met google" round={true} {...({ name: "q" } as any)}></Input>
             <Button FAB={true} className="right-round large" icon="search" type="submit"></Button>

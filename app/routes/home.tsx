@@ -164,7 +164,7 @@ export default function Home() {
         <form action="https://www.google.com/search" method="get" >
           <nav ref={zoekbalk} className="center-align no-space">
             <Input label="Zoeken met google" round={true} {...({ name: "q" } as any)}></Input>
-            <Button FAB={true} className="right-round large" icon="search" type="submit"></Button>
+            <Button fab={true} className="right-round large" icon="search" type="submit"></Button>
           </nav>
         </form>
       </article>
@@ -177,10 +177,10 @@ export default function Home() {
       })}
 
     </div>
-    <Space size='medium-space'></Space>
+    <Space size='medium'></Space>
     <div className="absolute bottom right padding">
 
-      {mode === "edit" ? <Button FAB={true} icon="add" shape="square" onClick={() => {
+      {mode === "edit" ? <Button fab={true} icon="add" shape="square" onClick={() => {
         setShowEditMenu(true)
         // TODO: dit echt de data geven
         setEditMenuOpenNow({
